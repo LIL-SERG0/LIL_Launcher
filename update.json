@@ -1,6 +1,6 @@
 {
-    "Version":  "1.3.3.0",
-    "Url":  "https://github.com/LIL-SERG0/LIL_Launcher/releases/download/LIL_Launcher-1.3.3.0/LIL_Launcher.zip",
-    "Sha256":  "9252A46DBBDB4111BD70B2FDFB6B1FC2AC53060283DC90981F978FF3DCB89455",
-    "Notes":  "Индикатор загрузки больше не перекрывает настройки"
+    "Version":  "1.3.4.0",
+    "Url":  "https://github.com/LIL-SERG0/LIL_Launcher/releases/download/LIL_Launcher-1.3.4.0/LIL_Launcher.zip",
+    "Sha256":  "072FAF0D746D46E767518CF69D59A8859C334858369CA254035EA3A43ACD2925",
+    "Notes":  "Отдельное окно обновления, индикатор загрузки на прежнем месте"
 }
