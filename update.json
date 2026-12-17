@@ -1,6 +1,6 @@
 {
-    "Version":  "1.3.5.0",
-    "Url":  "https://github.com/LIL-SERG0/LIL_Launcher/releases/download/LIL_Launcher-1.3.5.0/LIL_Launcher.zip",
-    "Sha256":  "0C018D3B702198F933BA3C9608DD925837AD5371B8796C0F3D79DF115D25033B",
-    "Notes":  "Лаунчер занимает меньше памяти во время игры"
+    "Version":  "1.3.6.0",
+    "Url":  "https://github.com/LIL-SERG0/LIL_Launcher/releases/download/LIL_Launcher-1.3.6.0/LIL_Launcher.zip",
+    "Sha256":  "8E85B08AFBF3A7847FF4F3F104EC96623E9190F0196C502F909CC6599132BD76",
+    "Notes":  "Кнопки для папки игры и модов в настройках"
 }
