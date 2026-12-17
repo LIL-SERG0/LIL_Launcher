@@ -1,6 +1,6 @@
 {
-    "Version":  "1.3.6.0",
-    "Url":  "https://github.com/LIL-SERG0/LIL_Launcher/releases/download/LIL_Launcher-1.3.6.0/LIL_Launcher.zip",
-    "Sha256":  "8E85B08AFBF3A7847FF4F3F104EC96623E9190F0196C502F909CC6599132BD76",
-    "Notes":  "Кнопки для папки игры и модов в настройках"
+    "Version":  "1.3.7.0",
+    "Url":  "https://github.com/LIL-SERG0/LIL_Launcher/releases/download/LIL_Launcher-1.3.7.0/LIL_Launcher.zip",
+    "Sha256":  "2A5C9D4E23B6DB3B6AD099CE670023939D82F62C895A628FCC8633ABE1950449",
+    "Notes":  "Forge и OptiFine теперь запускаются, версии разбиты на разделы, у игры есть значок"
 }
